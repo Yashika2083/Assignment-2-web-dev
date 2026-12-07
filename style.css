@@ -1,0 +1,186 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    text-align: center;
+}
+
+/* Header Styling */
+header {
+    background-color: #0755b5;
+    color: white;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Navigation Styling */
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #003b80;
+    border-radius: 5px;
+}
+
+/* Section Styling */
+section {
+    padding: 40px 20px;
+    margin: 15px auto;
+}
+
+h2 {
+    color: #0755b5;
+    margin-bottom: 20px;
+}
+
+/* About Section */
+#about img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 15px;
+    box-shadow: 0 4px 10px gray;
+}
+
+#about p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Horizontal Line */
+hr {
+    border: 0;
+    border-top: 3px solid #ccc;
+    margin: 10px 0;
+}
+
+/* Skills Table */
+#skills table {
+    width: 60%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #0755b5;
+    padding: 12px;
+}
+
+th {
+    background-color: #0755b5;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #e4efff;
+}
+
+/* Projects Styling */
+.project {
+    background-color: white;
+    width: 60%;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.project:hover {
+    transform: scale(1.02);
+}
+
+/* Contact Form */
+#contact table {
+    width: 60%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Button Styling */
+button {
+    background-color: #0755b5;
+    color: white;
+    padding: 10px 35px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #003b80;
+}
+
+/* Footer */
+footer {
+    background-color: #0755b5;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Back to Top Button */
+.top-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0755b5;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.top-button:hover {
+    background-color: #003b80;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    #skills table,
+    #contact table,
+    .project {
+        width: 95%;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+}
